@@ -18,4 +18,4 @@
 * Developer documentation covers new feature
 * Changelog entry added
 
-/label ~feature
+/label ~type::feature

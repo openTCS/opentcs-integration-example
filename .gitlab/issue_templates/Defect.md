@@ -40,4 +40,4 @@
 * New tests added or existing tests improved to help prevent future defects
 * Changelog entry added
 
-/label ~defect
+/label ~type::defect

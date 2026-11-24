@@ -24,4 +24,4 @@
 * Developer documentation covers new feature
 * Changelog entry added
 
-/label ~enhancement
+/label ~type::enhancement
