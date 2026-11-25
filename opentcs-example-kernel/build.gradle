@@ -37,7 +37,9 @@ distributions {
 
         includeEmptyDirs false
       }
-      from "${sourceSets.main.resources.srcDirs[0]}/com/example/kernel/distribution"
+      from ("${sourceSets.main.resources.srcDirs[0]}/com/example/kernel/distribution") {
+        duplicatesStrategy = DuplicatesStrategy.INCLUDE
+      }
     }
   }
 }
